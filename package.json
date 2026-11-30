@@ -1,0 +1,16 @@
+{
+  "name": "presentacion-temple",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-static": "1.84.0",
+    "reveal.js": "6.0.2",
+    "vite": "8.4.0"
+  }
+}

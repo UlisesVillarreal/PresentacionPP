@@ -1,0 +1,51 @@
+<section class="tech" data-title="Stack tecnológico">
+  <!-- data-fragment-index: pulsación en la que aparece (0 = primera flecha).
+       --t: momento de entrada dentro de esa pulsación.
+       --g: turno del ícono en la ola de brillo. -->
+
+  <!-- Va primero para quedar detrás de las tarjetas y flechas (aparece con la flecha 2) -->
+  <div class="fragment docker" data-fragment-index="1" style="--t: 0.45s">
+    <svg viewBox="0 0 737 469" aria-hidden="true"><rect x="1" y="1" width="735" height="467" rx="30" /></svg>
+    <span>Docker Compose</span>
+  </div>
+
+  <!-- Flecha 1: usuarios y navegador -->
+  <div class="fragment card node users" data-fragment-index="0" style="--g: 0s">
+    <span class="medal" data-icon="users"></span>
+    <h3>Usuarios</h3>
+    <p>Superusuario, administrador<br />y empleados</p>
+  </div>
+  <i class="fragment arrow down a1" data-fragment-index="0" style="--t: 0.5s"></i>
+  <div class="fragment card node browser" data-fragment-index="0" style="--t: 0.9s; --g: 0.3s">
+    <span class="medal" data-icon="monitor"></span>
+    <h3>Navegador web</h3>
+    <p>HTML5 · CSS3 · JavaScript</p>
+  </div>
+
+  <!-- Flecha 2: HTTP, Docker Compose y Django -->
+  <span class="fragment link-label http" data-fragment-index="1">HTTP</span>
+  <i class="fragment arrow both a2" data-fragment-index="1"></i>
+  <div class="fragment card node django" data-fragment-index="1" style="--t: 0.85s; --g: 0.6s">
+    <span class="medal" data-icon="code-xml"></span>
+    <h3>Aplicación Django</h3>
+    <p>Python 3.12 · Django 5.2.18<br />Plantillas, permisos y reglas de<br />negocio</p>
+  </div>
+
+  <!-- Flecha 3: base de datos y copias de seguridad -->
+  <span class="fragment link-label orm" data-fragment-index="2">ORM</span>
+  <i class="fragment arrow both a3" data-fragment-index="2"></i>
+  <div class="fragment card node postgres" data-fragment-index="2" style="--t: 0.5s; --g: 0.9s">
+    <span class="medal" data-icon="database"></span>
+    <h3>PostgreSQL 17</h3>
+    <p>Base de datos relacional</p>
+  </div>
+  <i class="fragment arrow down a4" data-fragment-index="2" style="--t: 1s"></i>
+  <div class="fragment card node backups" data-fragment-index="2" style="--t: 1.4s; --g: 1.2s">
+    <span class="medal" data-icon="history"></span>
+    <h3>Backups</h3>
+    <p>Automáticos con pg_dump</p>
+  </div>
+
+  <!-- Flecha 4: control de versiones -->
+  <p class="fragment git" data-fragment-index="3">Control de versiones: Git</p>
+</section>
